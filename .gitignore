@@ -1,0 +1,4 @@
+.env
+functions/.env
+node_modules/
+bug_report.md

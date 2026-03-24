@@ -1,0 +1,22 @@
+{
+  "name": "fafi",
+  "version": "1.0.0",
+  "description": "FaFi (Fast Fix Agent) - AI-powered bug triage",
+  "type": "module",
+  "main": "server.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "bin": {
+    "fafi": "./src/main.js"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "serve": "node server.js",
+    "cli": "node ./src/main.js",
+    "ui": "node ./src/main.js ui"
+  },
+  "dependencies": {
+    "firebase": "^12.11.0"
+  }
+}

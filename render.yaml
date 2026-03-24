@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: fafi
+    env: node
+    buildCommand: ""
+    startCommand: node server.js
+    envVars:
+      - key: NODE_VERSION
+        value: 20
+      - key: OPENROUTER_API_KEY
+        sync: false
